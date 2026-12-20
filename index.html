@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>kawaw — Vocal Mixing</title>
+  <meta name="description" content="kawawの歌ってみた・ボーカルMIX依頼受付専用ポートフォリオ＆料金サイト。料金・サンプル音源・制作環境・注意事項を掲載しています。" />
+  <meta property="og:title" content="kawaw — Vocal Mixing" />
+  <meta property="og:description" content="歌ってみた・ボーカルMIXの依頼受付サイトです。" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@913kawaw" />
+
+  <!-- Google Fonts: Noto Sans JP / Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- =========================================================
+       Header / Navigation
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="kawaw トップへ戻る">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" stroke="currentColor" stroke-width="1.2" />
+          <circle cx="12" cy="12" r="5.5" stroke="currentColor" stroke-width="1.1" />
+          <line x1="6.5" y1="12" x2="6.5" y2="12" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+          <line x1="9.25" y1="9" x2="9.25" y2="15" stroke="currentColor" stroke-width="1.2" />
+          <line x1="12" y1="6.5" x2="12" y2="17.5" stroke="currentColor" stroke-width="1.2" />
+          <line x1="14.75" y1="9.5" x2="14.75" y2="14.5" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+        <span class="brand-name font-en">kawaw</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="グローバルナビゲーション">
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#works" class="nav-link">Works</a>
+        <a href="#gear" class="nav-link">Gear</a>
+        <a href="#flow" class="nav-link">Flow</a>
+        <a href="#contact" class="nav-link nav-link--accent">Contact</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav"
+        aria-label="メニューを開く">
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         Hero Section
+         ========================================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Subtle architectural SVG background grid -->
+      <svg class="hero-grid-bg" aria-hidden="true">
+        <defs>
+          <pattern id="draft-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#111111" stroke-width="0.6" stroke-opacity="0.06" />
+            <path d="M 48 0 L 48 4 M 44 0 L 48 0" fill="none" stroke="#111111" stroke-width="0.8"
+              stroke-opacity="0.14" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#draft-grid)" />
+      </svg>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span class="font-en">Vocal Mixing</span>
+          </div>
+
+          <h1 class="hero-title font-en" id="hero-title">kawaw</h1>
+
+          <p class="hero-lead">
+            歌ってみた・ボーカルMIXの依頼受付サイトです。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">
+              <span>料金・内容を見る</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <polyline points="6 13 12 19 18 13" />
+              </svg>
+            </a>
+
+            <a href="#works" class="btn btn-secondary">
+              <span>サンプルを聴く</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                aria-hidden="true">
+                <polygon points="6 4 20 12 6 20 6 4" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <a href="https://x.com/913kawaw" target="_blank" rel="noopener noreferrer" class="hero-meta-item">
+              <span class="meta-label font-en">X</span>
+              <span class="meta-value font-en">@913kawaw</span>
+            </a>
+            <span class="hero-meta-divider" aria-hidden="true"></span>
+            <span class="hero-meta-item">
+              <span class="meta-label font-en">Discord</span>
+              <span class="meta-value font-en">kawa913</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Geometric Concentric Circles + Minimal Vocal Waveform SVG Art -->
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="hero-geo-svg" viewBox="0 0 420 420" fill="none">
+            <line x1="210" y1="16" x2="210" y2="404" stroke="#E2E4E8" stroke-width="1" />
+            <line x1="16" y1="210" x2="404" y2="210" stroke="#E2E4E8" stroke-width="1" />
+
+            <circle cx="210" cy="210" r="184" stroke="#E2E4E8" stroke-width="1" />
+            <circle cx="210" cy="210" r="144" stroke="#C8CCD4" stroke-width="0.9" stroke-dasharray="3 5"
+              class="geo-ring-slow" />
+            <circle cx="210" cy="210" r="106" stroke="#111111" stroke-width="0.9" stroke-opacity="0.24" />
+            <circle cx="210" cy="210" r="68" stroke="#E2E4E8" stroke-width="1" />
+
+            <path d="M 38 50 V 38 H 50" stroke="#111111" stroke-width="1" stroke-opacity="0.4" />
+            <path d="M 382 50 V 38 H 370" stroke="#111111" stroke-width="1" stroke-opacity="0.4" />
+            <path d="M 38 370 V 382 H 50" stroke="#111111" stroke-width="1" stroke-opacity="0.4" />
+            <path d="M 382 370 V 382 H 370" stroke="#111111" stroke-width="1" stroke-opacity="0.4" />
+
+            <line x1="80" y1="80" x2="340" y2="340" stroke="#E2E4E8" stroke-width="0.7" />
+            <line x1="340" y1="80" x2="80" y2="340" stroke="#E2E4E8" stroke-width="0.7" />
+
+            <g class="geo-wave" stroke="#111111" stroke-linecap="square">
+              <line x1="66" y1="204" x2="66" y2="216" stroke-width="1.2" stroke-opacity="0.28" />
+              <line x1="78" y1="196" x2="78" y2="224" stroke-width="1.2" stroke-opacity="0.35" />
+              <line x1="90" y1="186" x2="90" y2="234" stroke-width="1.2" stroke-opacity="0.45" />
+              <line x1="102" y1="198" x2="102" y2="222" stroke-width="1.2" stroke-opacity="0.35" />
+              <line x1="114" y1="170" x2="114" y2="250" stroke-width="1.3" stroke-opacity="0.6" />
+              <line x1="126" y1="152" x2="126" y2="268" stroke-width="1.4" stroke-opacity="0.75" />
+              <line x1="138" y1="180" x2="138" y2="240" stroke-width="1.2" stroke-opacity="0.52" />
+              <line x1="150" y1="160" x2="150" y2="260" stroke-width="1.3" stroke-opacity="0.7" />
+              <line x1="162" y1="138" x2="162" y2="282" stroke-width="1.4" stroke-opacity="0.88" />
+              <line x1="174" y1="174" x2="174" y2="246" stroke-width="1.2" stroke-opacity="0.58" />
+              <line x1="186" y1="118" x2="186" y2="302" stroke-width="1.6" stroke-opacity="0.95" />
+              <line x1="198" y1="146" x2="198" y2="274" stroke-width="1.4" stroke-opacity="0.82" />
+              <line x1="210" y1="102" x2="210" y2="318" stroke-width="1.8" stroke-opacity="1" />
+              <line x1="222" y1="140" x2="222" y2="280" stroke-width="1.4" stroke-opacity="0.82" />
+              <line x1="234" y1="126" x2="234" y2="294" stroke-width="1.5" stroke-opacity="0.92" />
+              <line x1="246" y1="168" x2="246" y2="252" stroke-width="1.2" stroke-opacity="0.6" />
+              <line x1="258" y1="144" x2="258" y2="276" stroke-width="1.4" stroke-opacity="0.8" />
+              <line x1="270" y1="166" x2="270" y2="254" stroke-width="1.3" stroke-opacity="0.64" />
+              <line x1="282" y1="182" x2="282" y2="238" stroke-width="1.2" stroke-opacity="0.5" />
+              <line x1="294" y1="158" x2="294" y2="262" stroke-width="1.3" stroke-opacity="0.68" />
+              <line x1="306" y1="176" x2="306" y2="244" stroke-width="1.2" stroke-opacity="0.54" />
+              <line x1="318" y1="192" x2="318" y2="228" stroke-width="1.2" stroke-opacity="0.4" />
+              <line x1="330" y1="184" x2="330" y2="236" stroke-width="1.2" stroke-opacity="0.42" />
+              <line x1="342" y1="198" x2="342" y2="222" stroke-width="1.2" stroke-opacity="0.32" />
+              <line x1="354" y1="205" x2="354" y2="215" stroke-width="1.2" stroke-opacity="0.25" />
+            </g>
+
+            <circle cx="210" cy="26" r="2.5" fill="#111111" />
+            <circle cx="394" cy="210" r="2.5" fill="#111111" />
+            <circle cx="210" cy="394" r="2.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.2" />
+            <circle cx="26" cy="210" r="2.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.2" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         01 / Pricing Section
+         ========================================================= -->
+    <section class="section section--sub" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-main">
+            <span class="section-index font-en">01</span>
+            <div>
+              <h2 class="section-title font-en">Pricing</h2>
+              <p class="section-subtitle">料金・内容・納期・お支払い</p>
+            </div>
+          </div>
+          <p class="section-lead">
+            ご依頼内容や料金については、楽曲やご希望をお伺いしながら X の DM または Discord で相談して決めています。
+          </p>
+        </div>
+
+        <!-- 料金グリッド -->
+        <div class="price-grid reveal" role="list" aria-label="ボーカルMIX料金表">
+          <article class="price-cell" role="listitem">
+            <span class="price-code font-en">PLAN 01</span>
+            <h3 class="price-label font-en">FULL</h3>
+            <p class="price-amount">
+              <span class="price-num font-en">7,000</span>
+              <span class="price-unit">円</span>
+            </p>
+            <p class="price-note">フル尺（1曲通し）</p>
+          </article>
+
+          <article class="price-cell" role="listitem">
+            <span class="price-code font-en">PLAN 02</span>
+            <h3 class="price-label">ワンコーラス</h3>
+            <p class="price-amount">
+              <span class="price-num font-en">4,000</span>
+              <span class="price-unit">円</span>
+            </p>
+            <p class="price-note">1番サイズ（目安）</p>
+          </article>
+
+          <article class="price-cell" role="listitem">
+            <span class="price-code font-en">PLAN 03</span>
+            <h3 class="price-label">ショート尺</h3>
+            <p class="price-amount">
+              <span class="price-num font-en">3,000</span>
+              <span class="price-unit">円</span>
+            </p>
+            <p class="price-note">サビ・ワンハーフ未満など</p>
+          </article>
+
+          <article class="price-cell price-cell--subtle" role="listitem">
+            <span class="price-code font-en">OPTION</span>
+            <h3 class="price-label">修正</h3>
+            <p class="price-amount">
+              <span class="price-num price-num--text">無料</span>
+            </p>
+            <p class="price-note">ご納得いただけるまで調整対応</p>
+          </article>
+        </div>
+
+        <!-- 詳細テーブル（MIX内容・納期・お支払い） -->
+        <div class="spec-table reveal">
+          <div class="spec-row">
+            <div class="spec-key">MIX内容</div>
+            <div class="spec-val">
+              <ul class="tag-list">
+                <li>ピッチ・タイミング補正</li>
+                <li>ノイズ除去</li>
+                <li>音量調整</li>
+                <li>EQ・コンプ</li>
+                <li>空間系</li>
+                <li>ハモリ生成</li>
+                <li class="tag-list-etc">など</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <div class="spec-key">納期</div>
+            <div class="spec-val">
+              <p class="spec-highlight">
+                <strong>作業スピードには自信があります！</strong> 依頼が溜まっていないときは、いつも <strong>3日以内</strong> に完成させています。
+              </p>
+              <div class="spec-items">
+                <div class="spec-item">
+                  <span class="spec-item-name">通常目安</span>
+                  <span class="spec-item-detail">3日〜1週間程度（混雑状況により前後）</span>
+                </div>
+                <div class="spec-item">
+                  <span class="spec-item-name">お急ぎ（確実な3日以内・即日指定）</span>
+                  <span class="spec-item-detail">要相談（目安 <span class="font-en">+4,000</span>円）</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <div class="spec-key">お支払い方法</div>
+            <div class="spec-val">
+              <p class="spec-strong">
+                原則 <strong>後払い</strong>（音源納品後にお支払い先をご案内、原則1週間以内にお支払い）
+              </p>
+              <div class="payment-chips">
+                <span class="payment-chip">銀行振込</span>
+                <span class="payment-chip">PayPay<span class="payment-sub">（※PayPayマネーライトでの支払いは不可）</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal geometric waveform divider -->
+    <div class="geo-divider" aria-hidden="true">
+      <div class="container">
+        <svg viewBox="0 0 1120 20" preserveAspectRatio="none" fill="none">
+          <line x1="0" y1="10" x2="512" y2="10" stroke="#E2E4E8" stroke-width="1" />
+          <g stroke="#111111" stroke-opacity="0.35" stroke-width="1">
+            <line x1="524" y1="7" x2="524" y2="13" />
+            <line x1="532" y1="4" x2="532" y2="16" />
+            <line x1="540" y1="6" x2="540" y2="14" />
+            <line x1="548" y1="2" x2="548" y2="18" />
+            <line x1="556" y1="5" x2="556" y2="15" />
+            <line x1="564" y1="1" x2="564" y2="19" />
+            <line x1="572" y1="5" x2="572" y2="15" />
+            <line x1="580" y1="3" x2="580" y2="17" />
+            <line x1="588" y1="6" x2="588" y2="14" />
+            <line x1="596" y1="8" x2="596" y2="12" />
+          </g>
+          <line x1="608" y1="10" x2="1120" y2="10" stroke="#E2E4E8" stroke-width="1" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         02 / Works Section
+         ========================================================= -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-main">
+            <span class="section-index font-en">02</span>
+            <div>
+              <h2 class="section-title font-en">Works</h2>
+              <p class="section-subtitle">ポートフォリオ・サンプル</p>
+            </div>
+          </div>
+          <p class="section-lead">
+            ボーカルMIXのサンプル確認にどうぞ。すべて自分で制作しています。
+          </p>
+        </div>
+
+        <div class="works-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="サンプル絞り込み">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
+              <span class="font-en">All</span>
+              <span class="filter-count font-en" data-count="all">0</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="vocal-mix" role="tab" aria-selected="false">
+              <span class="font-en">Vocal MIX</span>
+              <span class="filter-count font-en" data-count="vocal-mix">0</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="cover" role="tab" aria-selected="false">
+              <span class="font-en">Cover</span>
+              <span class="filter-count font-en" data-count="cover">0</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="works-grid" id="works-grid" aria-live="polite">
+          <!-- script.js の worksData から自動生成されます -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 / Gear & Plugins Section
+         ========================================================= -->
+    <section class="section section--sub" id="gear">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-main">
+            <span class="section-index font-en">03</span>
+            <div>
+              <h2 class="section-title font-en">Gear &amp; Plugins</h2>
+              <p class="section-subtitle">制作環境・使用プラグイン</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 制作環境 3列 -->
+        <div class="env-strip reveal">
+          <div class="env-item">
+            <span class="env-label font-en">DAW</span>
+            <span class="env-value font-en">Studio One 7</span>
+          </div>
+          <div class="env-item">
+            <span class="env-label font-en">I/O</span>
+            <span class="env-value font-en">Audient iD4 mkII</span>
+          </div>
+          <div class="env-item">
+            <span class="env-label">部屋</span>
+            <span class="env-value">1DK 家賃<span class="font-en">30k</span></span>
+          </div>
+        </div>
+
+        <!-- 使用頻度の高いプラグイン 2×2グリッド -->
+        <div class="plugin-block reveal">
+          <h3 class="subsection-heading">使用頻度の高いプラグイン</h3>
+          <div class="plugin-grid">
+            <div class="plugin-cell">
+              <div class="plugin-head">
+                <span class="plugin-num font-en">01</span>
+                <h4 class="plugin-category">ピッチ・タイミング補正</h4>
+              </div>
+              <ul class="plugin-list font-en">
+                <li>Celemony Melodyne</li>
+              </ul>
+            </div>
+
+            <div class="plugin-cell">
+              <div class="plugin-head">
+                <span class="plugin-num font-en">02</span>
+                <h4 class="plugin-category font-en">iZotope</h4>
+              </div>
+              <ul class="plugin-list font-en">
+                <li>Ozone 11</li>
+                <li>Neutron Elements</li>
+                <li>Nectar 4 Elements</li>
+                <li>RX 10</li>
+                <li>Neoverb</li>
+              </ul>
+            </div>
+
+            <div class="plugin-cell">
+              <div class="plugin-head">
+                <span class="plugin-num font-en">03</span>
+                <h4 class="plugin-category font-en">Universal Audio (UADx)</h4>
+              </div>
+              <ul class="plugin-list font-en">
+                <li>1176</li>
+                <li>LA-2A</li>
+                <li>Pultec</li>
+              </ul>
+            </div>
+
+            <div class="plugin-cell">
+              <div class="plugin-head">
+                <span class="plugin-num font-en">04</span>
+                <h4 class="plugin-category">その他</h4>
+              </div>
+              <ul class="plugin-list font-en">
+                <li>T-De-Esser</li>
+                <li>Analog Delay</li>
+                <li>VEQ-MG4+</li>
+                <li class="plugin-etc">etc...</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 / Order Flow Section
+         ========================================================= -->
+    <section class="section" id="flow">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-main">
+            <span class="section-index font-en">04</span>
+            <div>
+              <h2 class="section-title font-en">Order Flow</h2>
+              <p class="section-subtitle">ご依頼の流れ</p>
+            </div>
+          </div>
+        </div>
+
+        <ol class="flow-steps reveal">
+          <li class="flow-step">
+            <div class="flow-step-top">
+              <span class="flow-num font-en">01</span>
+              <span class="flow-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="flow-title">音源・メッセージ送付</h3>
+            <p class="flow-desc">XのDM または Discord に送信してください。</p>
+          </li>
+
+          <li class="flow-step">
+            <div class="flow-step-top">
+              <span class="flow-num font-en">02</span>
+              <span class="flow-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="flow-title">音源確認・金額提示</h3>
+            <p class="flow-desc">ご了承後、作業開始となります。</p>
+          </li>
+
+          <li class="flow-step">
+            <div class="flow-step-top">
+              <span class="flow-num font-en">03</span>
+              <span class="flow-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="flow-title">音源共有・修正</h3>
+            <p class="flow-desc">無料修正対応いたします。</p>
+          </li>
+
+          <li class="flow-step">
+            <div class="flow-step-top">
+              <span class="flow-num font-en">04</span>
+              <span class="flow-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="flow-title">納品・お支払い</h3>
+            <p class="flow-desc">お支払い先ご案内後、原則1週間以内に後払いをお願いします。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         05 / Guidelines Section
+         ========================================================= -->
+    <section class="section section--sub" id="guidelines">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-main">
+            <span class="section-index font-en">05</span>
+            <div>
+              <h2 class="section-title font-en">Guidelines</h2>
+              <p class="section-subtitle">注意事項</p>
+            </div>
+          </div>
+        </div>
+
+        <ul class="guideline-list reveal">
+          <li class="guideline-item">
+            <span class="guideline-num font-en">01</span>
+            <div class="guideline-body">
+              <strong class="guideline-lead">スマホ録音・イヤホン録音の音源もOKです！</strong>そのままお気軽にご相談ください。
+            </div>
+          </li>
+
+          <li class="guideline-item">
+            <span class="guideline-num font-en">02</span>
+            <div class="guideline-body">
+              酷すぎるノイズ、過度な部屋鳴り、大きくピッチやタイミングを外している音源、トラック分けがされていない音源はお断りさせていただく場合があります。
+            </div>
+          </li>
+
+          <li class="guideline-item">
+            <span class="guideline-num font-en">03</span>
+            <div class="guideline-body">
+              INSTは本家様から配布されているものを入れてください。ボーカルを抜いたINSTでのご依頼はお断りしております。
+            </div>
+          </li>
+
+          <li class="guideline-item">
+            <span class="guideline-num font-en">04</span>
+            <div class="guideline-body">
+              トラックは頭出しをし、モノラルで書き出したものをファイルにまとめてお送りください。まとめたファイル名は「活動名、曲名」でお送りください。トラックの名前も <code>main</code> /
+              <code>hamo</code> 等、わかるように名前を付けていただくようお願いします。（※できなくても大丈夫です！）
+            </div>
+          </li>
+
+          <li class="guideline-item">
+            <span class="guideline-num font-en">05</span>
+            <div class="guideline-body">
+              お支払いは音源納品後の後払い（銀行振込 または PayPay※マネーライト不可）です。原則1週間以内にお支払いください。遅れる場合は必ずご連絡をお願いします。
+            </div>
+          </li>
+
+          <li class="guideline-item">
+            <span class="guideline-num font-en">06</span>
+            <div class="guideline-body">
+              お振込み完了後、確認のためDMにて「完了報告」と「振込名義」のご連絡をお願いします。振込先には個人情報が含まれるため口外はお控えください。ご連絡なく支払いが遅れた場合、次回から先払い対応とさせていただきます。
+            </div>
+          </li>
+
+          <li class="guideline-item">
+            <span class="guideline-num font-en">07</span>
+            <div class="guideline-body">
+              動画投稿サイトのクレジットに、名前（<strong class="font-en">kawaw</strong>）と XのID（<strong
+                class="font-en">@913kawaw</strong>）の記載をお願いします。
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         06 / Contact & Optional Template Section
+         ========================================================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-main">
+            <span class="section-index font-en">06</span>
+            <div>
+              <h2 class="section-title font-en">Contact</h2>
+              <p class="section-subtitle">連絡先・任意テンプレート</p>
+            </div>
+          </div>
+          <p class="section-lead">
+            ご依頼・ご相談は X の DM（<span class="font-en">@913kawaw</span>）または Discord（<span
+              class="font-en">kawa913</span>）までお気軽にどうぞ。
+          </p>
+        </div>
+
+        <div class="contact-list reveal">
+          <a href="https://x.com/913kawaw" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <span class="contact-key font-en">X</span>
+            <span class="contact-val font-en">@913kawaw</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <div class="contact-row">
+            <span class="contact-key font-en">Discord</span>
+            <span class="contact-val font-en">kawa913</span>
+            <span class="contact-note">ID検索・DM</span>
+          </div>
+        </div>
+
+        <div class="template-section reveal">
+          <h3 class="template-heading">
+            一応テンプレートもあります（そのまま埋めて送っても、書ける項目だけでも大丈夫です）
+          </h3>
+          <div class="template-box">
+            <pre class="template-code">【ボーカルMIX ご依頼】
+・活動名（お名前）：
+・曲名／本家様URL：
+・尺：FULL / ワンコーラス / ショート尺
+・ご希望の納期：通常 / お急ぎ（希望日：　）
+・音源データURL：
+・トラック構成（メイン・ハモリ等）：
+・ご希望の仕上がり・参考音源（任意）：
+・お支払い方法：銀行振込 / PayPay（※マネーライト不可）
+・その他・ご相談：</pre>
+          </div>
+          <p class="template-footnote">
+            ※ファイルの中に全ての音源をまとめていただいて大丈夫です。ダウンロード期限を最長に設定してください。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       Footer
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-name font-en">kawaw</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <span class="footer-role font-en">Vocal Mixing</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://x.com/913kawaw" target="_blank" rel="noopener noreferrer" class="footer-link font-en">
+          X (@913kawaw)
+        </a>
+        <span class="footer-link font-en">Discord (kawa913)</span>
+      </div>
+
+      <p class="footer-copy font-en">&copy; 2026 kawaw</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       YouTube Embed Modal
+       ========================================================= -->
+  <div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel" id="modal-panel">
+      <div class="modal-header">
+        <div class="modal-heading">
+          <span class="modal-badge font-en" id="modal-badge"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="閉じる">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-frame-wrap" id="modal-frame-wrap">
+        <!-- iframe is dynamically inserted on open and removed on close -->
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-footer-meta">
+          <span class="modal-role" id="modal-role"></span>
+          <span class="modal-local-note" id="modal-local-note" hidden>
+            ※ローカル閲覧（file://）時は埋め込みが再生できない場合があります。右のボタンから直接開いてください。
+          </span>
+        </div>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary modal-yt-btn"
+          id="modal-external-link">
+          <span>YouTubeで直接開く</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            aria-hidden="true">
+            <line x1="7" y1="17" x2="17" y2="7" />
+            <polyline points="8 7 17 7 17 16" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
