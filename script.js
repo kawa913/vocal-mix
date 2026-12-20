@@ -1,5 +1,5 @@
 /* =====================================================================
-   かわう — Vocal Mixing
+   kawaw — Vocal Mixing
    Interactive Script (No Build Step / GitHub Pages Ready)
    ===================================================================== */
 
@@ -27,6 +27,19 @@
    ===================================================================== */
 const worksData = [
   {
+    title: 'しらないプラネット / shikisai - kawaw (cover)',
+    category: 'cover',
+    role: '歌唱・Vocal MIX',
+    url: 'https://youtu.be/fQa8ftPsNq4'
+  },
+  {
+    title: 'デビットビット歌ってみた 味方N',
+    category: 'vocal-mix',
+    role: 'Vocal MIX（ご依頼制作）',
+    badge: 'ご依頼制作',
+    url: 'https://youtube.com/shorts/-hfMzH9rZ34'
+  },
+  {
     title: '染色体に魔法 / ひらぎ 歌ってみた ver.あじろ',
     category: 'vocal-mix',
     role: 'Vocal MIX（ご依頼制作）',
@@ -41,25 +54,19 @@ const worksData = [
     url: 'https://youtu.be/V9hLhLBG94I'
   },
   {
-    title: 'ふたりぼっち音楽隊 / 猫舘こたつ - 歌ってみた かわう',
-    category: 'cover',
-    role: '歌唱・Vocal MIX',
-    url: 'https://youtu.be/nwxoYEEd8GU'
-  },
-  {
-    title: 'エメラルド / こんにちは谷田さん - 歌ってみた かわう',
+    title: 'エメラルド / こんにちは谷田さん - 歌ってみた kawaw',
     category: 'cover',
     role: '歌唱・Vocal MIX・初音ミク調声（コーラス）',
     url: 'https://youtu.be/T2ncBdkr4wU'
   },
   {
-    title: 'メタモルフォーゼ / 初星学園 - かわう',
+    title: 'メタモルフォーゼ / 初星学園 - kawaw',
     category: 'cover',
     role: '歌唱・Vocal MIX',
     url: 'https://youtu.be/nWvA0WnxF1M'
   },
   {
-    title: 'プアプア / 東京真中 - 歌ってみた ver.かわう',
+    title: 'プアプア / 東京真中 - 歌ってみた ver.kawaw',
     category: 'cover',
     role: '歌唱・Vocal MIX',
     url: 'https://youtu.be/3uCQdaPooyI'
@@ -72,14 +79,13 @@ const worksData = [
     url: 'https://www.nicovideo.jp/watch/sm46846160'
   },
   {
-    title: 'ポルターガイスト / Kai - かわう(cover)',
+    title: 'ポルターガイスト / Kai - kawaw(cover)',
     category: 'cover',
     role: '歌唱・Vocal MIX',
     url: 'https://youtu.be/wW7OmFT_uLo'
   }
 ];
 
-const DISCORD_ID = 'kawa913';
 
 /* ---------------------------------------------------------------------
    URL Helpers
@@ -91,23 +97,26 @@ function isTodoUrl(url) {
 function extractYouTubeId(url) {
   if (isTodoUrl(url)) return null;
   try {
-    const parsed = new URL(url);
-    const host = parsed.hostname.replace(/^www\./, '');
+    const parsed = new URL(url.trim());
+    const host = parsed.hostname.replace(/^(www\.|m\.)/, '');
+    let candidate = null;
     if (host === 'youtu.be') {
-      return parsed.pathname.split('/').filter(Boolean)[0] || null;
-    }
-    if (host === 'youtube.com' || host === 'm.youtube.com') {
+      candidate = parsed.pathname.split('/').filter(Boolean)[0] || null;
+    } else if (host === 'youtube.com') {
       const v = parsed.searchParams.get('v');
-      if (v) return v;
-      const parts = parsed.pathname.split('/').filter(Boolean);
-      if ((parts[0] === 'shorts' || parts[0] === 'embed') && parts[1]) {
-        return parts[1];
+      if (v) {
+        candidate = v;
+      } else {
+        const parts = parsed.pathname.split('/').filter(Boolean);
+        if ((parts[0] === 'shorts' || parts[0] === 'embed' || parts[0] === 'live') && parts[1]) {
+          candidate = parts[1];
+        }
       }
     }
+    return candidate && /^[A-Za-z0-9_-]{11}$/.test(candidate) ? candidate : null;
   } catch (_) {
     return null;
   }
-  return null;
 }
 
 function detectPlatform(item) {
@@ -429,19 +438,25 @@ function openVideoModal(item, ytId) {
   const titleEl = document.getElementById('modal-title');
   const roleEl = document.getElementById('modal-role');
   const extLink = document.getElementById('modal-external-link');
+  const localNoteEl = document.getElementById('modal-local-note');
   if (!modal || !frameWrap) return;
 
   lastFocusedElement = document.activeElement;
-  badgeEl.textContent = getCategoryLabel(item.category);
-  titleEl.textContent = item.title;
-  roleEl.textContent = item.role;
-  extLink.href = item.url;
+  if (badgeEl) badgeEl.textContent = getCategoryLabel(item.category);
+  if (titleEl) titleEl.textContent = item.title;
+  if (roleEl) roleEl.textContent = item.role;
+  if (extLink) extLink.href = item.url;
+  if (localNoteEl) {
+    localNoteEl.hidden = window.location.protocol !== 'file:';
+  }
 
   const iframe = document.createElement('iframe');
-  iframe.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0`;
-  iframe.title = item.title;
-  iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+  iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+  iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
   iframe.allowFullscreen = true;
+  iframe.title = item.title;
+  iframe.src = `https://www.youtube.com/embed/${ytId}?autoplay=1&rel=0&playsinline=1`;
   frameWrap.replaceChildren(iframe);
 
   modal.hidden = false;
@@ -477,63 +492,6 @@ function initModal() {
       closeVideoModal();
       closeMobileMenu();
     }
-  });
-}
-
-/* ---------------------------------------------------------------------
-   Clipboard Copy & Toast Notification
-   --------------------------------------------------------------------- */
-let toastTimer = null;
-
-function showToast(message = 'コピーしました') {
-  const toast = document.getElementById('toast');
-  const msgEl = document.getElementById('toast-message');
-  if (!toast || !msgEl) return;
-
-  msgEl.textContent = message;
-  toast.classList.add('is-visible');
-
-  if (toastTimer) clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => {
-    toast.classList.remove('is-visible');
-  }, 2400);
-}
-
-async function copyText(text, successMessage) {
-  try {
-    if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(text);
-    } else {
-      const textarea = document.createElement('textarea');
-      textarea.value = text;
-      textarea.setAttribute('readonly', '');
-      textarea.style.position = 'fixed';
-      textarea.style.top = '-9999px';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textarea);
-    }
-    showToast(successMessage);
-  } catch (_) {
-    showToast('コピーに失敗しました');
-  }
-}
-
-function initCopyButtons() {
-  const templateEl = document.getElementById('request-template');
-  document.querySelectorAll('[data-copy-template]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const text = templateEl ? templateEl.textContent.trim() : '';
-      if (text) copyText(text, 'テンプレートをコピーしました');
-    });
-  });
-
-  document.querySelectorAll('[data-copy-discord]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      copyText(DISCORD_ID, `Discord ID（${DISCORD_ID}）をコピーしました`);
-    });
   });
 }
 
@@ -600,7 +558,6 @@ document.addEventListener('DOMContentLoaded', () => {
   renderWorks('all');
   initFilters();
   initModal();
-  initCopyButtons();
   initMobileMenu();
   initScrollReveal();
 });
