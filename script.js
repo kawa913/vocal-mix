@@ -9,7 +9,7 @@
 
    各オブジェクトの形式：
    - title    : 曲名・表示タイトル
-   - category : 'vocal-mix'（依頼・他者歌唱） | 'cover'（歌唱＋MIX）
+   - category : 'guitar' | 'bass' | 'song'（歌） | 'mix'（ミックス） | 'other'（その他）
    - role     : 担当内容（例：'Vocal MIX（ご依頼制作）' / '歌唱・Vocal MIX'）
    - badge    : （任意）カード左上に表示する補足ラベル（例：'ご依頼制作'）
    - platform : （任意）'youtube' | 'niconico' | 'other'（未指定時はURLから自動判定）
@@ -19,7 +19,7 @@
    追加例：
    {
      title: '楽曲名 / アーティスト - 歌ってみた',
-     category: 'vocal-mix',
+     category: 'mix',
      role: 'Vocal MIX（ご依頼制作）',
      badge: 'ご依頼制作',
      url: 'TODO_URL' // 後で公開URLに差し替え
@@ -28,78 +28,78 @@
 const worksData = [
   {
     title: 'しらないプラネット / shikisai - kawaw (cover)',
-    category: 'cover',
+    category: 'song',
     role: '歌唱・Vocal MIX',
     url: 'https://youtu.be/fQa8ftPsNq4'
   },
   {
     title: 'デビットビット歌ってみた 味方N',
-    category: 'vocal-mix',
+    category: 'mix',
     role: 'Vocal MIX（ご依頼制作）',
     badge: 'ご依頼制作',
     url: 'https://youtube.com/shorts/-hfMzH9rZ34'
   },
   {
     title: '染色体に魔法 / ひらぎ 歌ってみた ver.あじろ',
-    category: 'vocal-mix',
+    category: 'mix',
     role: 'Vocal MIX（ご依頼制作）',
     badge: 'ご依頼制作',
     url: 'https://youtu.be/tneRjtbEx8I'
   },
   {
     title: '死にたくなったら電話して（彼方-kanata-／原曲：カササギ）',
-    category: 'vocal-mix',
+    category: 'mix',
     role: 'Vocal MIX（ご依頼制作）',
     badge: 'ご依頼制作',
     url: 'https://youtu.be/V9hLhLBG94I'
   },
   {
     title: 'エメラルド / こんにちは谷田さん - 歌ってみた kawaw',
-    category: 'cover',
+    category: 'song',
     role: '歌唱・Vocal MIX・初音ミク調声（コーラス）',
     url: 'https://youtu.be/T2ncBdkr4wU'
   },
   {
     title: 'メタモルフォーゼ / 初星学園 - kawaw',
-    category: 'cover',
+    category: 'song',
     role: '歌唱・Vocal MIX',
     url: 'https://youtu.be/nWvA0WnxF1M'
   },
   {
     title: 'プアプア / 東京真中 - 歌ってみた ver.kawaw',
-    category: 'cover',
+    category: 'song',
     role: '歌唱・Vocal MIX',
     url: 'https://youtu.be/3uCQdaPooyI'
   },
   {
     title: '「ねえ、言っちゃうよ。」初星学園 cover',
-    category: 'cover',
+    category: 'song',
     role: '歌唱・Vocal MIX',
     platform: 'niconico',
     url: 'https://www.nicovideo.jp/watch/sm46846160'
   },
   {
     title: 'ポルターガイスト / Kai - kawaw(cover)',
-    category: 'cover',
+    category: 'song',
     role: '歌唱・Vocal MIX',
     url: 'https://youtu.be/wW7OmFT_uLo'
   },
   {
     title: 'なぜ？謎？！ANSWER / ギター弾いてみた',
-    category: 'instrument',
+    category: 'guitar',
     role: 'ギター演奏',
     badge: '再生14万回以上',
     url: 'https://youtu.be/9HFlseOJF4I'
   },
   {
     title: '東京キネマティックナイト / DmyDoll',
-    category: 'instrument',
+    category: 'guitar',
     role: 'ギター（オリジナル曲に参加）',
     url: 'https://youtu.be/d54GIBFJELM'
   },
   {
     title: 'MONSTER / 藍井エイル - ベース弾いてみた',
-    category: 'instrument',
+    category: 'bass',
     role: 'ベース演奏・MIX・動画編集',
     url: 'https://youtu.be/G43g-mSpEoY'
   }
@@ -156,9 +156,11 @@ function detectPlatform(item) {
 }
 
 function getCategoryLabel(category) {
-  if (category === 'vocal-mix') return 'Vocal MIX';
-  if (category === 'instrument') return 'Guitar / Bass';
-  return 'Cover';
+  if (category === 'guitar') return 'ギター';
+  if (category === 'bass') return 'ベース';
+  if (category === 'song') return '歌';
+  if (category === 'mix') return 'ミックス';
+  return 'その他';
 }
 
 /* ---------------------------------------------------------------------
@@ -343,7 +345,7 @@ function buildWorkCard(item) {
   metaRow.className = 'work-meta-row';
 
   const catTag = document.createElement('span');
-  catTag.className = item.category === 'vocal-mix' ? 'work-tag work-tag--solid' : 'work-tag';
+  catTag.className = item.category === 'mix' ? 'work-tag work-tag--solid' : 'work-tag';
   catTag.textContent = getCategoryLabel(item.category);
   metaRow.appendChild(catTag);
 
@@ -410,9 +412,11 @@ function buildWorkCard(item) {
 function updateFilterCounts() {
   const counts = {
     all: worksData.length,
-    'vocal-mix': worksData.filter((item) => item.category === 'vocal-mix').length,
-    cover: worksData.filter((item) => item.category === 'cover').length,
-    instrument: worksData.filter((item) => item.category === 'instrument').length
+    guitar: worksData.filter((item) => item.category === 'guitar').length,
+    bass: worksData.filter((item) => item.category === 'bass').length,
+    song: worksData.filter((item) => item.category === 'song').length,
+    mix: worksData.filter((item) => item.category === 'mix').length,
+    other: worksData.filter((item) => item.category === 'other').length
   };
   Object.entries(counts).forEach(([key, value]) => {
     const el = document.querySelector(`[data-count="${key}"]`);

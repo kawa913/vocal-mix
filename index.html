@@ -43,7 +43,7 @@
       <nav class="site-nav" id="site-nav" aria-label="グローバルナビゲーション">
         <a href="#about" class="nav-link">About</a>
         <a href="#works" class="nav-link">Works</a>
-        <a href="#pricing" class="nav-link">Vocal MIX依頼</a>
+        <a href="#pricing" class="nav-link nav-link--button">ボーカルMIX依頼</a>
         <a href="#sns" class="nav-link">SNS</a>
         <a href="#contact" class="nav-link nav-link--accent">Contact</a>
       </nav>
@@ -205,24 +205,30 @@
 
         <div class="about-grid reveal">
           <article class="about-cell">
-            <span class="about-code font-en">01 / Vocal</span>
-            <h3 class="about-title">歌唱</h3>
+            <span class="about-code font-en">01 / Guitar</span>
+            <h3 class="about-title">ギター</h3>
+            <p class="about-text">ギター弾いてみたの制作や、楽曲へのギター録音での参加をしています。</p>
+          </article>
+          <article class="about-cell">
+            <span class="about-code font-en">02 / Bass</span>
+            <h3 class="about-title">ベース</h3>
+            <p class="about-text">ベース弾いてみたの制作や、楽曲へのベース録音での参加をしています。</p>
+          </article>
+          <article class="about-cell">
+            <span class="about-code font-en">03 / Vocal</span>
+            <h3 class="about-title">歌</h3>
             <p class="about-text">歌ってみたを中心に、ボーカルパートの歌唱をしています。</p>
           </article>
           <article class="about-cell">
-            <span class="about-code font-en">02 / Guitar・Bass</span>
-            <h3 class="about-title">ギター・ベース</h3>
-            <p class="about-text">演奏動画の制作や、楽曲へのギター・ベース録音での参加をしています。</p>
+            <span class="about-code font-en">04 / Vocal MIX</span>
+            <h3 class="about-title">ミックス</h3>
+            <p class="about-text">ピッチ・タイミング補正からマスタリングまで対応しています。</p>
+            <a href="#pricing" class="about-request-btn">ボーカルMIX依頼はこちら<span aria-hidden="true">→</span></a>
           </article>
           <article class="about-cell">
-            <span class="about-code font-en">03 / Vocal MIX</span>
-            <h3 class="about-title">ボーカルMIX</h3>
-            <p class="about-text">ピッチ・タイミング補正からマスタリングまで対応しています。ご依頼は<a href="#pricing" class="about-link">こちら</a>からどうぞ。</p>
-          </article>
-          <article class="about-cell">
-            <span class="about-code font-en">04 / Video・SNS</span>
-            <h3 class="about-title">動画・SNS</h3>
-            <p class="about-text">YouTube、TikTok、X、Instagramで作品や日常を投稿しています。</p>
+            <span class="about-code font-en">05 / Other</span>
+            <h3 class="about-title">その他</h3>
+            <p class="about-text">動画編集やSNS投稿など、音楽まわりの制作をいろいろやっています。コラボも可能です。</p>
           </article>
         </div>
       </div>
@@ -249,20 +255,28 @@
         <div class="works-toolbar reveal">
           <div class="filter-tabs" role="tablist" aria-label="サンプル絞り込み">
             <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
-              <span class="font-en">All</span>
+              <span>すべて</span>
               <span class="filter-count font-en" data-count="all">0</span>
             </button>
-            <button type="button" class="filter-tab" data-filter="vocal-mix" role="tab" aria-selected="false">
-              <span class="font-en">Vocal MIX</span>
-              <span class="filter-count font-en" data-count="vocal-mix">0</span>
+            <button type="button" class="filter-tab" data-filter="guitar" role="tab" aria-selected="false">
+              <span>ギター</span>
+              <span class="filter-count font-en" data-count="guitar">0</span>
             </button>
-            <button type="button" class="filter-tab" data-filter="cover" role="tab" aria-selected="false">
-              <span class="font-en">Cover</span>
-              <span class="filter-count font-en" data-count="cover">0</span>
+            <button type="button" class="filter-tab" data-filter="bass" role="tab" aria-selected="false">
+              <span>ベース</span>
+              <span class="filter-count font-en" data-count="bass">0</span>
             </button>
-            <button type="button" class="filter-tab" data-filter="instrument" role="tab" aria-selected="false">
-              <span class="font-en">Guitar / Bass</span>
-              <span class="filter-count font-en" data-count="instrument">0</span>
+            <button type="button" class="filter-tab" data-filter="song" role="tab" aria-selected="false">
+              <span>歌</span>
+              <span class="filter-count font-en" data-count="song">0</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="mix" role="tab" aria-selected="false">
+              <span>ミックス</span>
+              <span class="filter-count font-en" data-count="mix">0</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="other" role="tab" aria-selected="false">
+              <span>その他</span>
+              <span class="filter-count font-en" data-count="other">0</span>
             </button>
           </div>
         </div>
