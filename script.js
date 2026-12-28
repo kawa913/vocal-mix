@@ -1,5 +1,5 @@
 /* =====================================================================
-   kawaw — Vocal Mixing
+   kawaw — Portfolio / Vocal Mixing
    Interactive Script (No Build Step / GitHub Pages Ready)
    ===================================================================== */
 
@@ -83,6 +83,25 @@ const worksData = [
     category: 'cover',
     role: '歌唱・Vocal MIX',
     url: 'https://youtu.be/wW7OmFT_uLo'
+  },
+  {
+    title: 'なぜ？謎？！ANSWER / ギター弾いてみた',
+    category: 'instrument',
+    role: 'ギター演奏',
+    badge: '再生14万回以上',
+    url: 'https://youtu.be/9HFlseOJF4I'
+  },
+  {
+    title: '東京キネマティックナイト / DmyDoll',
+    category: 'instrument',
+    role: 'ギター（オリジナル曲に参加）',
+    url: 'https://youtu.be/d54GIBFJELM'
+  },
+  {
+    title: 'MONSTER / 藍井エイル - ベース弾いてみた',
+    category: 'instrument',
+    role: 'ベース演奏・MIX・動画編集',
+    url: 'https://youtu.be/G43g-mSpEoY'
   }
 ];
 
@@ -137,7 +156,9 @@ function detectPlatform(item) {
 }
 
 function getCategoryLabel(category) {
-  return category === 'vocal-mix' ? 'Vocal MIX' : 'Cover';
+  if (category === 'vocal-mix') return 'Vocal MIX';
+  if (category === 'instrument') return 'Guitar / Bass';
+  return 'Cover';
 }
 
 /* ---------------------------------------------------------------------
@@ -390,7 +411,8 @@ function updateFilterCounts() {
   const counts = {
     all: worksData.length,
     'vocal-mix': worksData.filter((item) => item.category === 'vocal-mix').length,
-    cover: worksData.filter((item) => item.category === 'cover').length
+    cover: worksData.filter((item) => item.category === 'cover').length,
+    instrument: worksData.filter((item) => item.category === 'instrument').length
   };
   Object.entries(counts).forEach(([key, value]) => {
     const el = document.querySelector(`[data-count="${key}"]`);

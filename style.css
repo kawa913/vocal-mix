@@ -1,5 +1,5 @@
 /* =====================================================================
-   kawaw — Vocal Mixing
+   kawaw — Portfolio / Vocal Mixing
    Monochrome / White / Minimal / Geometric Stylesheet
    ===================================================================== */
 
@@ -1522,6 +1522,128 @@ svg {
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+
+/* ---------------------------------------------------------------------
+   Portfolio additions (hero request banner / about / sns)
+   --------------------------------------------------------------------- */
+.hero-request {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 520px;
+  margin-bottom: 28px;
+  padding: 18px 22px;
+  background-color: var(--ink);
+  color: #FFFFFF;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius);
+  transition: background-color 0.18s ease, transform 0.12s ease;
+}
+
+.hero-request:hover {
+  background-color: var(--accent-hover);
+}
+
+.hero-request-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-request-code {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.hero-request-title {
+  font-size: 1.22rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.hero-request-sub {
+  font-size: 0.82rem;
+  opacity: 0.82;
+}
+
+.hero-request-arrow {
+  font-size: 1.5rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--ink);
+  border-left: 1px solid var(--border);
+}
+
+.about-cell {
+  padding: 28px 24px;
+  background-color: var(--bg);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.about-code {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  margin-bottom: 14px;
+}
+
+.about-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.about-text {
+  font-size: 0.9rem;
+  color: var(--ink-sub);
+  line-height: 1.85;
+}
+
+.about-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.sns-block {
+  margin-bottom: 44px;
+  scroll-margin-top: calc(var(--header-h) + 12px);
+}
+
+@media (max-width: 960px) {
+  .about-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-request {
+    max-width: none;
+    padding: 16px 18px;
+  }
+
+  .hero-request-title {
+    font-size: 1.08rem;
+  }
 }
 
 /* ---------------------------------------------------------------------
