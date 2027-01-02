@@ -27,6 +27,12 @@
    ===================================================================== */
 const worksData = [
   {
+    title: '将棋一番！(feat.歌愛ユキ) / Yukopi - ベース弾いてみた',
+    category: 'bass',
+    role: 'ベース演奏',
+    url: 'https://youtu.be/DenKk8wpAD4'
+  },
+  {
     title: 'しらないプラネット / shikisai - kawaw (cover)',
     category: 'song',
     role: '歌唱・Vocal MIX',
