@@ -603,3 +603,24 @@ document.querySelectorAll('[data-osechi-filter]').forEach((link) => {
     if (tab) tab.click();
   });
 });
+
+
+// Copy ID buttons (X / Discord)
+document.querySelectorAll('[data-copy]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const text = button.getAttribute('data-copy');
+    const original = button.innerHTML;
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (e) {
+      const area = document.createElement('textarea');
+      area.value = text;
+      document.body.appendChild(area);
+      area.select();
+      document.execCommand('copy');
+      area.remove();
+    }
+    button.textContent = 'コピーしました';
+    setTimeout(() => { button.innerHTML = original; }, 1600);
+  });
+});
