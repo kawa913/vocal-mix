@@ -1720,6 +1720,136 @@ svg {
   flex-wrap: wrap;
 }
 
+
+/* Osechi hero (hand-drawn, black & white) */
+.hero--osechi {
+  padding: 56px 0 64px;
+  background: #FFFFFF;
+}
+
+.osechi-wrap {
+  max-width: 760px;
+  text-align: center;
+}
+
+.osechi-eyebrow {
+  font-family: "Yomogi", "Noto Sans JP", sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  transform: rotate(-1deg);
+}
+
+.osechi-title {
+  font-family: "Yomogi", "Noto Sans JP", sans-serif;
+  font-size: clamp(2.6rem, 8vw, 4.2rem);
+  line-height: 1.15;
+  margin: 6px 0 4px;
+  transform: rotate(-0.6deg);
+}
+
+.osechi-lead {
+  font-family: "Yomogi", "Noto Sans JP", sans-serif;
+  font-size: 1.05rem;
+  margin-bottom: 26px;
+}
+
+.osechi-box {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding: 14px;
+  border: 2.5px solid #111111;
+  border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px;
+  box-shadow: 5px 6px 0 rgba(17, 17, 17, 0.9);
+  background: #FFFFFF;
+  transform: rotate(-0.3deg);
+}
+
+.osechi-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 148px;
+  padding: 14px 8px 12px;
+  color: #111111;
+  background: #FFFFFF;
+  border: 1.8px solid #111111;
+  border-radius: 225px 14px 255px 14px / 14px 255px 14px 225px;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+}
+
+.osechi-cell:nth-child(odd) { transform: rotate(-0.7deg); }
+.osechi-cell:nth-child(even) { transform: rotate(0.6deg); }
+
+a.osechi-cell:hover,
+a.osechi-cell:focus-visible {
+  background: #111111;
+  color: #FFFFFF;
+  transform: rotate(0deg) translateY(-2px);
+}
+
+.osechi-icon {
+  width: 74px;
+  height: 58px;
+}
+
+.osechi-label {
+  font-family: "Yomogi", "Noto Sans JP", sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.osechi-sub {
+  font-size: 0.78rem;
+  line-height: 1.35;
+  opacity: 0.75;
+}
+
+.osechi-cell--center {
+  background: #111111;
+  color: #FFFFFF;
+}
+
+.osechi-center-name {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transform: rotate(-2deg);
+}
+
+.osechi-request {
+  margin: 30px auto 0;
+  max-width: 560px;
+  text-align: left;
+}
+
+.osechi-more {
+  margin-top: 18px;
+  font-family: "Yomogi", "Noto Sans JP", sans-serif;
+  font-size: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.osechi-more a {
+  color: #111111;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  .osechi-box { gap: 7px; padding: 10px; }
+  .osechi-cell { min-height: 118px; padding: 10px 4px 8px; }
+  .osechi-icon { width: 56px; height: 44px; }
+  .osechi-label { font-size: 1.02rem; }
+  .osechi-sub { font-size: 0.68rem; }
+  .osechi-center-name { font-size: 1.25rem; }
+}
+
 /* ---------------------------------------------------------------------
    Responsive
    --------------------------------------------------------------------- */

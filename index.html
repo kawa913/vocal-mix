@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Yomogi&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -60,128 +60,75 @@
     <!-- =========================================================
          Hero Section
          ========================================================= -->
-    <section class="hero" aria-labelledby="hero-title">
-      <!-- Subtle architectural SVG background grid -->
-      <svg class="hero-grid-bg" aria-hidden="true">
-        <defs>
-          <pattern id="draft-grid" width="48" height="48" patternUnits="userSpaceOnUse">
-            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#111111" stroke-width="0.6" stroke-opacity="0.06" />
-            <path d="M 48 0 L 48 4 M 44 0 L 48 0" fill="none" stroke="#111111" stroke-width="0.8"
-              stroke-opacity="0.14" />
-          </pattern>
-        </defs>
-        <rect width="100%" height="100%" fill="url(#draft-grid)" />
-      </svg>
+    <section class="hero hero--osechi" aria-labelledby="hero-title">
+      <div class="container osechi-wrap">
+        <p class="osechi-eyebrow">歌・ギター・ベース・ボーカルMIX</p>
+        <h1 class="osechi-title" id="hero-title">かわうのおせち</h1>
+        <p class="osechi-lead">具を押すと飛びます。全部白黒、手書き風です。</p>
 
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <div class="hero-eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span class="font-en">Vocal / Guitar / Bass / Mixing</span>
-          </div>
-
-          <h1 class="hero-title font-en" id="hero-title">kawaw</h1>
-
-          <a href="#pricing" class="hero-request">
-            <span class="hero-request-main">
-              <span class="hero-request-code font-en">Vocal MIX Request</span>
-              <span class="hero-request-title">ボーカルMIX依頼はこちら</span>
-              <span class="hero-request-sub">料金・納期・依頼方法を見る</span>
-            </span>
-            <span class="hero-request-arrow" aria-hidden="true">→</span>
+        <div class="osechi-box" role="navigation" aria-label="おせちメニュー">
+          <a class="osechi-cell" href="#works" data-osechi-filter="guitar">
+            <svg class="osechi-icon" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 58 C18 52 17 40 25 34 C31 29 36 31 40 27 L66 6 C70 3 76 7 74 12 L52 38 C58 43 57 54 50 60 C44 65 34 63 28 58 Z"/><circle cx="38" cy="46" r="6"/><path d="M45 39 L68 15 M41 43 L64 19"/><path d="M70 5 l4 3 M66 9 l4 3"/></svg>
+            <span class="osechi-label">ギター</span>
+            <span class="osechi-sub">弾いてみた・録音参加</span>
           </a>
-
-          <p class="hero-lead">
-            歌・ギター・ベース・ボーカルMIXを中心に、音楽制作をしています。<br />
-            歌ってみたや演奏動画の制作、ご依頼制作、コラボなど、お気軽に声をかけてください。
-          </p>
-
-          <div class="hero-actions">
-            <a href="#works" class="btn btn-primary">
-              <span>作品を見る</span>
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                aria-hidden="true">
-                <line x1="12" y1="5" x2="12" y2="19" />
-                <polyline points="6 13 12 19 18 13" />
-              </svg>
-            </a>
-
-            <a href="#sns" class="btn btn-secondary">
-              <span>SNSを見る</span>
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                aria-hidden="true">
-                <polygon points="6 4 20 12 6 20 6 4" />
-              </svg>
-            </a>
+          <a class="osechi-cell" href="#works" data-osechi-filter="bass">
+            <svg class="osechi-icon" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 62 C15 56 16 43 24 38 C30 34 35 36 39 31 L72 5 C76 2 81 6 79 11 L50 40 C57 46 55 58 47 63 C40 68 30 67 24 62 Z"/><circle cx="35" cy="50" r="4"/><path d="M42 42 L74 13"/><circle cx="75" cy="6" r="2"/><circle cx="70" cy="11" r="2"/><circle cx="65" cy="16" r="2"/></svg>
+            <span class="osechi-label">ベース</span>
+            <span class="osechi-sub">弾いてみた・録音参加</span>
+          </a>
+          <a class="osechi-cell" href="#works" data-osechi-filter="song">
+            <svg class="osechi-icon" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 12 C48 9 55 14 54 22 L52 38 C51 45 43 47 39 42 C36 38 37 30 38 22 C38 17 39 14 42 12 Z"/><path d="M31 34 C29 48 38 56 47 55 C56 54 62 46 61 33"/><path d="M46 55 L45 68 M34 69 C41 67 52 67 58 69"/><path d="M72 18 v18 M72 18 c5-3 9-2 12 1 M72 36 c-6-2-10 2-8 6 c2 4 9 3 10-2 c1-4-1-6-2-4"/></svg>
+            <span class="osechi-label">歌ってみた</span>
+            <span class="osechi-sub">歌の作品</span>
+          </a>
+          <a class="osechi-cell" href="#pricing" >
+            <svg class="osechi-icon" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M25 10 C24 28 26 50 25 68 M50 9 C51 27 49 51 50 69 M75 11 C74 29 76 49 75 67"/><rect x="17" y="26" width="17" height="9" rx="3" transform="rotate(-3 25 30)"/><rect x="42" y="44" width="17" height="9" rx="3" transform="rotate(2 50 48)"/><rect x="67" y="18" width="17" height="9" rx="3" transform="rotate(-2 75 22)"/></svg>
+            <span class="osechi-label">ミックス依頼</span>
+            <span class="osechi-sub">料金・納期はこちら</span>
+          </a>
+          <div class="osechi-cell osechi-cell--center" aria-hidden="true">
+            <span class="osechi-center-name font-en">kawaw</span>
+            <span class="osechi-sub">お品書き</span>
           </div>
-
-          <div class="hero-meta">
-            <a href="https://x.com/913kawaw" target="_blank" rel="noopener noreferrer" class="hero-meta-item">
-              <span class="meta-label font-en">X</span>
-              <span class="meta-value font-en">@913kawaw</span>
-            </a>
-            <span class="hero-meta-divider" aria-hidden="true"></span>
-            <span class="hero-meta-item">
-              <span class="meta-label font-en">Discord</span>
-              <span class="meta-value font-en">kawa913</span>
-            </span>
-          </div>
+          <a class="osechi-cell" href="#about" >
+            <svg class="osechi-icon" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 12 C58 20 70 24 76 34 C82 45 76 60 64 65 C54 69 40 68 32 60 C24 52 25 39 33 31 C39 25 45 19 50 12 Z"/><path d="M50 12 C49 7 52 4 57 3"/><path d="M38 45 c4-4 9 3 13-1 c4-3 8 2 12-1"/></svg>
+            <span class="osechi-label">その他</span>
+            <span class="osechi-sub">できること</span>
+          </a>
+          <a class="osechi-cell" href="https://x.com/913kawaw" target="_blank" rel="noopener noreferrer">
+            <svg class="osechi-icon" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 14 C40 28 58 48 73 66 M72 13 C59 29 42 48 27 67"/></svg>
+            <span class="osechi-label">X</span>
+            <span class="osechi-sub">@913kawaw</span>
+          </a>
+          <a class="osechi-cell" href="https://www.instagram.com/913kawaw/" target="_blank" rel="noopener noreferrer">
+            <svg class="osechi-icon" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 12 C42 10 60 11 72 13 C76 26 75 52 73 66 C59 69 40 68 27 66 C24 50 25 27 28 12 Z"/><circle cx="50" cy="39" r="13"/><circle cx="66" cy="22" r="2" fill="currentColor"/></svg>
+            <span class="osechi-label">Instagram</span>
+            <span class="osechi-sub">@913kawaw</span>
+          </a>
+          <a class="osechi-cell" href="https://www.youtube.com/@kawaw913" target="_blank" rel="noopener noreferrer">
+            <svg class="osechi-icon" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 22 C34 19 64 19 82 23 C85 36 84 50 81 60 C63 64 36 63 19 60 C16 47 16 34 18 22 Z"/><path d="M43 31 L62 41 L43 52 Z"/></svg>
+            <span class="osechi-label">YouTube</span>
+            <span class="osechi-sub">@kawaw913</span>
+          </a>
         </div>
 
-        <!-- Geometric Concentric Circles + Minimal Vocal Waveform SVG Art -->
-        <div class="hero-visual" aria-hidden="true">
-          <svg class="hero-geo-svg" viewBox="0 0 420 420" fill="none">
-            <line x1="210" y1="16" x2="210" y2="404" stroke="#E2E4E8" stroke-width="1" />
-            <line x1="16" y1="210" x2="404" y2="210" stroke="#E2E4E8" stroke-width="1" />
+        <a href="#pricing" class="hero-request osechi-request">
+          <span class="hero-request-main">
+            <span class="hero-request-code font-en">Vocal MIX Request</span>
+            <span class="hero-request-title">ボーカルMIX依頼はこちら</span>
+            <span class="hero-request-sub">フルコーラス6,000円。料金・納期・依頼方法を見る</span>
+          </span>
+          <span class="hero-request-arrow" aria-hidden="true">→</span>
+        </a>
 
-            <circle cx="210" cy="210" r="184" stroke="#E2E4E8" stroke-width="1" />
-            <circle cx="210" cy="210" r="144" stroke="#C8CCD4" stroke-width="0.9" stroke-dasharray="3 5"
-              class="geo-ring-slow" />
-            <circle cx="210" cy="210" r="106" stroke="#111111" stroke-width="0.9" stroke-opacity="0.24" />
-            <circle cx="210" cy="210" r="68" stroke="#E2E4E8" stroke-width="1" />
-
-            <path d="M 38 50 V 38 H 50" stroke="#111111" stroke-width="1" stroke-opacity="0.4" />
-            <path d="M 382 50 V 38 H 370" stroke="#111111" stroke-width="1" stroke-opacity="0.4" />
-            <path d="M 38 370 V 382 H 50" stroke="#111111" stroke-width="1" stroke-opacity="0.4" />
-            <path d="M 382 370 V 382 H 370" stroke="#111111" stroke-width="1" stroke-opacity="0.4" />
-
-            <line x1="80" y1="80" x2="340" y2="340" stroke="#E2E4E8" stroke-width="0.7" />
-            <line x1="340" y1="80" x2="80" y2="340" stroke="#E2E4E8" stroke-width="0.7" />
-
-            <g class="geo-wave" stroke="#111111" stroke-linecap="square">
-              <line x1="66" y1="204" x2="66" y2="216" stroke-width="1.2" stroke-opacity="0.28" />
-              <line x1="78" y1="196" x2="78" y2="224" stroke-width="1.2" stroke-opacity="0.35" />
-              <line x1="90" y1="186" x2="90" y2="234" stroke-width="1.2" stroke-opacity="0.45" />
-              <line x1="102" y1="198" x2="102" y2="222" stroke-width="1.2" stroke-opacity="0.35" />
-              <line x1="114" y1="170" x2="114" y2="250" stroke-width="1.3" stroke-opacity="0.6" />
-              <line x1="126" y1="152" x2="126" y2="268" stroke-width="1.4" stroke-opacity="0.75" />
-              <line x1="138" y1="180" x2="138" y2="240" stroke-width="1.2" stroke-opacity="0.52" />
-              <line x1="150" y1="160" x2="150" y2="260" stroke-width="1.3" stroke-opacity="0.7" />
-              <line x1="162" y1="138" x2="162" y2="282" stroke-width="1.4" stroke-opacity="0.88" />
-              <line x1="174" y1="174" x2="174" y2="246" stroke-width="1.2" stroke-opacity="0.58" />
-              <line x1="186" y1="118" x2="186" y2="302" stroke-width="1.6" stroke-opacity="0.95" />
-              <line x1="198" y1="146" x2="198" y2="274" stroke-width="1.4" stroke-opacity="0.82" />
-              <line x1="210" y1="102" x2="210" y2="318" stroke-width="1.8" stroke-opacity="1" />
-              <line x1="222" y1="140" x2="222" y2="280" stroke-width="1.4" stroke-opacity="0.82" />
-              <line x1="234" y1="126" x2="234" y2="294" stroke-width="1.5" stroke-opacity="0.92" />
-              <line x1="246" y1="168" x2="246" y2="252" stroke-width="1.2" stroke-opacity="0.6" />
-              <line x1="258" y1="144" x2="258" y2="276" stroke-width="1.4" stroke-opacity="0.8" />
-              <line x1="270" y1="166" x2="270" y2="254" stroke-width="1.3" stroke-opacity="0.64" />
-              <line x1="282" y1="182" x2="282" y2="238" stroke-width="1.2" stroke-opacity="0.5" />
-              <line x1="294" y1="158" x2="294" y2="262" stroke-width="1.3" stroke-opacity="0.68" />
-              <line x1="306" y1="176" x2="306" y2="244" stroke-width="1.2" stroke-opacity="0.54" />
-              <line x1="318" y1="192" x2="318" y2="228" stroke-width="1.2" stroke-opacity="0.4" />
-              <line x1="330" y1="184" x2="330" y2="236" stroke-width="1.2" stroke-opacity="0.42" />
-              <line x1="342" y1="198" x2="342" y2="222" stroke-width="1.2" stroke-opacity="0.32" />
-              <line x1="354" y1="205" x2="354" y2="215" stroke-width="1.2" stroke-opacity="0.25" />
-            </g>
-
-            <circle cx="210" cy="26" r="2.5" fill="#111111" />
-            <circle cx="394" cy="210" r="2.5" fill="#111111" />
-            <circle cx="210" cy="394" r="2.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.2" />
-            <circle cx="26" cy="210" r="2.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.2" />
-          </svg>
-        </div>
+        <p class="osechi-more">
+          <a href="https://www.tiktok.com/@kawaw913" target="_blank" rel="noopener noreferrer">TikTok @kawaw913</a>
+          <span aria-hidden="true">／</span>
+          <span>Discord kawa913</span>
+          <span aria-hidden="true">／</span>
+          <a href="#works">作品ぜんぶ見る</a>
+        </p>
       </div>
     </section>
 

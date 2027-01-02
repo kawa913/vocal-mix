@@ -587,3 +587,13 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initScrollReveal();
 });
+
+
+// Osechi menu: jump to Works with the matching filter applied
+document.querySelectorAll('[data-osechi-filter]').forEach((link) => {
+  link.addEventListener('click', () => {
+    const filter = link.getAttribute('data-osechi-filter');
+    const tab = document.querySelector(`.filter-tab[data-filter="${filter}"]`);
+    if (tab) tab.click();
+  });
+});
